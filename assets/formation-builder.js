@@ -8,6 +8,7 @@
 
   const players = [
     { id: "kayden", name: "Kayden", role: "CM", number: "05", image: "/assets/players/kayden.png" },
+    { id: "brady", name: "Brady", role: "CAM / CM · LB", number: "14", image: "/assets/players/brady.png" },
     { id: "brycen", name: "Brycen", role: "RW · Captain", number: "10", image: "/assets/players/brycen.png" },
     { id: "tessa", name: "Tessa", role: "LW", number: "09", image: "/assets/players/tessa.png" },
     { id: "ruffles", name: "Ruffles", role: "Attacking substitute", number: "06", image: "/assets/players/ruffles.png" }
