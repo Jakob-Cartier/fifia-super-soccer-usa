@@ -13,6 +13,7 @@ window.USA_TEAM_RECORDS = {
   stats: [
     { id: "mark", name: "Mark", position: "Senior Goalkeeper", number: "1", appearances: null, goals: null, assists: null, saves: null, cleanSheets: null, rating: null },
     { id: "kayden", name: "Kayden", position: "Central Midfielder", number: "5", appearances: null, goals: null, assists: null, saves: null, cleanSheets: null, rating: null },
+    { id: "brady", name: "Brady", position: "CAM / CM · Left Back", number: "14", appearances: null, goals: null, assists: null, saves: null, cleanSheets: null, rating: null },
     { id: "brycen", name: "Brycen", position: "Right Wing · Captain", number: "10", appearances: null, goals: null, assists: null, saves: null, cleanSheets: null, rating: null },
     { id: "tessa", name: "Tessa", position: "Left Wing", number: "9", appearances: null, goals: null, assists: null, saves: null, cleanSheets: null, rating: null },
     { id: "ruffles", name: "Ruffles", position: "Right Wing · Attacking Substitute", number: "6", appearances: null, goals: null, assists: null, saves: null, cleanSheets: null, rating: null }
