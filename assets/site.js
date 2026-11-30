@@ -398,7 +398,8 @@
       item.setAttribute("aria-pressed", String(active));
     });
     cards.forEach((card) => {
-      const show = button.dataset.filter === "all" || button.dataset.filter === card.dataset.position;
+      const cardPositions = (card.dataset.position || "").split(/\\s+/).filter(Boolean);
+      const show = button.dataset.filter === "all" || cardPositions.includes(button.dataset.filter);
       card.hidden = !show;
       if (show) shown++;
     });
@@ -420,6 +421,7 @@
       "USA NATIONAL TEAM — ROBLOX FIFA SUPER SOCCER",
       "Mark — Senior Goalkeeper — #1",
       "Kayden — CM — Central Midfielder — #5",
+      "Brady — CAM / CM / LB — #14",
       "Brycen — RW — Captain — #10",
       "Tessa — LW — Forward — #9",
       "Ruffles — RW — Attacking Substitute — #6"
