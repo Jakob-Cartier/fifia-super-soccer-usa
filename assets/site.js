@@ -398,7 +398,7 @@
       item.setAttribute("aria-pressed", String(active));
     });
     cards.forEach((card) => {
-      const cardPositions = (card.dataset.position || "").split(/\\s+/).filter(Boolean);
+      const cardPositions = (card.dataset.position || "").split(/\s+/).filter(Boolean);
       const show = button.dataset.filter === "all" || cardPositions.includes(button.dataset.filter);
       card.hidden = !show;
       if (show) shown++;
