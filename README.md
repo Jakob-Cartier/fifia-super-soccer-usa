@@ -34,11 +34,12 @@ Each section is a folder with its own index.html, so page URLs do not end in .ht
 |---|---|---|---:|---|
 | Mark | GK | Senior Goalkeeper | 1 | Starter |
 | Kayden | CM | Central Midfielder | 5 | Starter |
+| Brady | CAM / CM / LB | Central Attacking Midfielder, Central Midfielder, Left Back | 14 | Versatile squad option |
 | Brycen | RW | Forward | 10 | Captain |
 | Tessa | LW | Forward | 9 | Starter |
 | Ruffles | RW | Right-wing attacking substitute | 6 | Substitute |
 
-Mark is listed as the senior goalkeeper wearing squad number 1. Player portraits are stored in `assets/players/` as lowercase PNG files. Mark's portrait is `mark.png`. Player descriptions are position-based and do not claim unconfirmed statistics or achievements.
+Mark is listed as the senior goalkeeper wearing squad number 1. Player portraits are stored in `assets/players/` as lowercase PNG files. Brady's portrait is `brady.png`; his collectible card intentionally crops the upper half of the avatar. Mark's portrait is `mark.png`. Player descriptions are position-based and do not claim unconfirmed statistics or achievements.
 
 ## Player application form
 
@@ -70,7 +71,7 @@ Add confirmed Player of the Match winners to `window.USA_TEAM_RECORDS.awards`. A
 
 ## Formation builder
 
-The formation builder is part of `/lineup/`. Visitors can preview three outfield shapes and assign the three available outfield slots to Kayden, Brycen, Tessa, or Ruffles. Mark remains fixed in goal. It is a local preview only; changing the formation does not change or save the official lineup.
+The formation builder is part of `/lineup/`. Visitors can preview three outfield shapes and assign the three available outfield slots to Kayden, Brady, Brycen, Tessa, or Ruffles. Brady is listed as CAM / CM / LB; Mark remains fixed in goal. It is a local preview only; changing the formation does not change or save the official lineup.
 
 ## Player cards and squad depth
 
