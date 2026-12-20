@@ -27,7 +27,8 @@
     Kayden: "/assets/players/kayden.png",
     Brycen: "/assets/players/brycen.png",
     Tessa: "/assets/players/tessa.png",
-    Ruffles: "/assets/players/ruffles.png"
+    Ruffles: "/assets/players/ruffles.png",
+    Ruff: "/assets/players/ruffles.png"
   };
 
   function eventLabel(event) {
@@ -325,10 +326,13 @@
     const meta = byId("matchday-meta");
     const status = byId("matchday-status");
     const starters = byId("matchday-starters");
+    const opponentStarters = byId("matchday-opponent-starters");
+    const opponentTeam = byId("matchday-opponent-team");
     const substitutes = byId("matchday-substitutes");
     const note = byId("matchday-note");
     if (!starters || !substitutes) return;
     starters.replaceChildren();
+    if (opponentStarters) opponentStarters.replaceChildren();
     substitutes.replaceChildren();
     if (!announcement) {
       if (title) title.textContent = "LINEUP NOT ANNOUNCED";
@@ -345,18 +349,31 @@
     const addPlayer = (target, player, substitute) => {
       const card = document.createElement("article");
       card.className = "matchday-player-card";
-      const image = document.createElement("img");
-      image.src = playerPhotos[player.name] || "";
-      image.alt = player.name || "Player";
-      card.append(image);
+      const photo = playerPhotos[player.name];
+      if (photo) {
+        const image = document.createElement("img");
+        image.src = photo;
+        image.alt = player.name || "Player";
+        card.append(image);
+      } else {
+        const avatar = document.createElement("span");
+        avatar.className = "matchday-player-placeholder";
+        avatar.textContent = (player.name || "P").slice(0, 2).toUpperCase();
+        avatar.setAttribute("aria-hidden", "true");
+        card.append(avatar);
+      }
       const details = document.createElement("div");
       details.append(text("strong", player.name || "Player"));
       details.append(text("small", [player.position, player.number ? "#" + player.number : ""].filter(Boolean).join(" · ")));
       card.append(details);
-      card.append(text("b", substitute ? "SUB" : "STARTER"));
+      card.append(text("b", player.badge || (substitute ? "SUB" : "STARTER")));
       target.append(card);
     };
     (Array.isArray(announcement.starters) ? announcement.starters : []).forEach((player) => addPlayer(starters, player, false));
+    if (opponentStarters) {
+      if (opponentTeam) opponentTeam.textContent = announcement.opponentTeamName || announcement.opponent || "OPPOSITION";
+      (Array.isArray(announcement.opponentStarters) ? announcement.opponentStarters : []).forEach((player) => addPlayer(opponentStarters, player, false));
+    }
     (Array.isArray(announcement.substitutes) ? announcement.substitutes : []).forEach((player) => addPlayer(substitutes, player, true));
     if (note) note.textContent = announcement.note || "Official matchday selection published by team staff.";
   }

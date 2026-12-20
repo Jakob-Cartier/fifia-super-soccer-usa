@@ -33,13 +33,13 @@ Each section is a folder with its own index.html, so page URLs do not end in .ht
 | Player | Position | Role | Number | Team duty |
 |---|---|---|---:|---|
 | Tessa | GK | Senior Goalkeeper | 9 | Starting role |
-| Mark | RW | Right Wing Forward | 1 | Starting role |
+| Mark | RW | Right Wing Forward | 1 | Starting role · Captain's armband |
 | Brycen | RW | Right Wing Forward | 10 | Team captain · Substitute |
-| Kayden | CM | Central Midfielder | 5 | Substitute · Captain's armband |
+| Kayden | CM | Central Midfielder | 5 | Substitute |
 | Brady | CAM / CM / LB | Central Attacking Midfielder, Central Midfielder, Left Back | 14 | Substitute · Versatile |
 | Ruff | RW | Right Wing | 6 | On loan to Belgium Men's National Team |
 
-Tessa is the senior goalkeeper and Mark is assigned as the right-wing forward. Brycen remains the team captain while listed as a substitute; Kayden currently holds the captain's armband and is also listed as a substitute. Brady remains a substitute. Ruff (formerly displayed as Ruffles) is on loan to Belgium Men's National Team and is unavailable for USMNT selection during the loan. Player portraits are stored in assets/players/ as lowercase PNG files. Player descriptions are position-based and do not claim unconfirmed statistics or achievements.
+Tessa is the senior goalkeeper and Mark is assigned as the right-wing forward. Brycen remains the team captain while listed as a substitute; Mark currently holds the captain's armband for the match. Brycen remains the team captain; Kayden is a substitute central midfielder. Brady remains a substitute. Ruff (formerly displayed as Ruffles) is on loan to Belgium Men's National Team and is unavailable for USMNT selection during the loan. Player portraits are stored in assets/players/ as lowercase PNG files. Player descriptions are position-based and do not claim unconfirmed statistics or achievements.
 
 ## Player application form
 

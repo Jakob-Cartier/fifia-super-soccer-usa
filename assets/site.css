@@ -2509,3 +2509,12 @@ input,select,textarea{border-radius:7px}
 .usa-loan-panel .usa-bench-row>b,.usa-loan-card .depth-player>b{background:#f8e0e5!important;color:#af2038!important}
 .usa-loan-card{border-left:4px solid #d52e43!important}
 .loan-collectible .collectible-captain{background:#d52e43}
+
+
+/* Two-sided matchday team sheet */
+.matchday-team-section{min-width:0;padding:16px;border:1px solid var(--line);border-radius:8px;background:color-mix(in srgb,var(--bg) 28%,transparent)}
+.matchday-opponent-section{border-color:color-mix(in srgb,var(--accent2) 45%,var(--line))}
+.matchday-bench-section{margin-top:22px;padding-top:18px;border-top:1px solid var(--line)}
+.matchday-player-placeholder{width:46px;height:46px;flex:0 0 auto;display:grid;place-items:center;border-radius:4px;background:linear-gradient(145deg,#0b2443,#24558c);color:#fff;font-size:14px;font-weight:950;letter-spacing:.05em}
+.matchday-opponent-section .matchday-player-card>b{background:#b5263b;color:#fff}
+@media(max-width:680px){.matchday-team-section{padding:11px}.matchday-bench-section{margin-top:16px}}

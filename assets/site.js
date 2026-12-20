@@ -430,7 +430,7 @@
     const roster = [
       "UNITED STATES MEN'S NATIONAL TEAM — ROBLOX FIFA SUPER SOCCER",
       "Tessa — Senior Goalkeeper — Starting Role — #9",
-      "Mark — Right Wing Forward — Starting Role — #1",
+      "Mark — Right Wing Forward — Starting Role — Captain's Armband — #1",
       "Brycen — Right Wing Forward — Substitute — Team Captain — #10",
       "Kayden — Central Midfielder — Substitute — Captain's Armband — #5",
       "Brady — CAM / CM / Left Back — Substitute — #14",

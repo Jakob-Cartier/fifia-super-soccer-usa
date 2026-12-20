@@ -22,16 +22,21 @@ window.USA_MATCH_HUB = {
     date: "2026-12-21",
     kickoff: "2:00 PM EST",
     venue: "USMNT Home Stadium",
-    formation: "PARTIAL ROLE LIST · REMAINING STARTERS TBA",
+    formation: "2V2 STARTING TEAMS",
     starters: [
-      { name: "Tessa", position: "Senior Goalkeeper", number: "9" },
-      { name: "Mark", position: "Right Wing Forward", number: "1" }
+      { name: "Tessa", position: "Goalkeeper", number: "9", badge: "GOALKEEPER" },
+      { name: "Mark", position: "Right Wing Forward · Captain Armband", number: "1", badge: "ARMBAND" }
     ],
     substitutes: [
       { name: "Brycen", position: "Right Wing Forward · Team Captain", number: "10" },
-      { name: "Kayden", position: "Central Midfielder · Captain's Armband", number: "5" },
+      { name: "Kayden", position: "Central Midfielder", number: "5" },
       { name: "Brady", position: "CAM / CM · Left Back", number: "14" },
     ],
-    note: "Partial role list for the December 21 friendly. Tessa and Mark are the currently assigned starting roles. Brycen, Kayden, and Brady are substitutes. Ruff is on loan to Belgium Men's National Team and is unavailable for USMNT selection. Other starting positions have not yet been assigned."
+    opponentTeamName: "Belgium Men's National Team (BMNT)",
+    opponentStarters: [
+      { name: "Ruff", position: "Goalkeeper", number: "6", badge: "GOALKEEPER" },
+      { name: "Kobe", position: "Outfield Player", number: "13", badge: "STARTER" }
+    ],
+    note: "Confirmed two-player starting teams for the December 21 international friendly. USA: Tessa (#9) in goal and Mark (#1) at right wing forward, wearing the captain's armband. Belgium: Ruff (#6) in goal and Kobe (#13) as the outfield player. Brycen remains the USMNT team captain; Mark wears the match armband."
   }
 };
