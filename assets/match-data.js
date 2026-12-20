@@ -31,8 +31,7 @@ window.USA_MATCH_HUB = {
       { name: "Brycen", position: "Right Wing Forward · Team Captain", number: "10" },
       { name: "Kayden", position: "Central Midfielder · Captain's Armband", number: "5" },
       { name: "Brady", position: "CAM / CM · Left Back", number: "14" },
-      { name: "Ruffles", position: "Right Wing · Attacking Substitute", number: "6" }
     ],
-    note: "Partial role list for the December 21 friendly. Tessa and Mark are the currently assigned starting roles. Brycen, Kayden, Brady, and Ruffles are substitutes. Other starting positions have not yet been assigned."
+    note: "Partial role list for the December 21 friendly. Tessa and Mark are the currently assigned starting roles. Brycen, Kayden, and Brady are substitutes. Ruff is on loan to Belgium Men's National Team and is unavailable for USMNT selection. Other starting positions have not yet been assigned."
   }
 };

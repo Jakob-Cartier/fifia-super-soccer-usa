@@ -11,7 +11,6 @@
     { id: "brady", name: "Brady", role: "CAM / CM · LB · Substitute", number: "14", image: "/assets/players/brady.png" },
     { id: "brycen", name: "Brycen", role: "RW · Team Captain · Substitute", number: "10", image: "/assets/players/brycen.png" },
     { id: "tessa", name: "Tessa", role: "Senior Goalkeeper", number: "09", image: "/assets/players/tessa.png" },
-    { id: "ruffles", name: "Ruffles", role: "Attacking substitute", number: "06", image: "/assets/players/ruffles.png" }
   ];
 
   const formations = {
@@ -47,7 +46,7 @@
   function createPlayerOption(player, selectedId) {
     const option = document.createElement("option");
     option.value = player.id;
-    option.textContent = player.name + (player.id === "ruffles" ? " · Substitute" : "");
+    option.textContent = player.name;
     option.selected = player.id === selectedId;
     return option;
   }

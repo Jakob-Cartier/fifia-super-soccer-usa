@@ -1,5 +1,15 @@
 (() => {
   const body = document.body;
+  const officialCrest = "/assets/usmnt-crest.svg";
+  document.querySelectorAll('img[src$="crest.png"]').forEach((image) => {
+    image.src = officialCrest;
+  });
+  document.querySelectorAll('link[rel~="icon"]').forEach((icon) => {
+    icon.href = officialCrest;
+    icon.type = "image/svg+xml";
+  });
+  const socialCrest = document.querySelector('meta[property="og:image"]');
+  if (socialCrest) socialCrest.content = "https://fifasupersoccer-usnational.futbol" + officialCrest;
 
   // Scheduled launch gate is configured inside installLaunchGate below (Eastern Time).
   function installLaunchGate() {
@@ -20,7 +30,7 @@
     gate.innerHTML = `
       <div class="launch-stars" aria-hidden="true"></div>
       <div class="launch-gate-inner">
-        <div class="launch-mark"><img src="/assets/crest.png" alt="USA National Team crest"></div>
+        <div class="launch-mark"><img src="/assets/usmnt-crest.svg" alt="USA National Team crest"></div>
         <div class="launch-kicker"><span class="launch-live-dot"></span> USA NATIONAL TEAM · WEBSITE UPDATE</div>
         <h1 class="launch-title">A NEW ERA<br><em>IS COMING.</em></h1>
         <p class="launch-message">The next chapter of the USA National Team is almost ready.</p>
@@ -424,7 +434,7 @@
       "Brycen — Right Wing Forward — Substitute — Team Captain — #10",
       "Kayden — Central Midfielder — Substitute — Captain's Armband — #5",
       "Brady — CAM / CM / Left Back — Substitute — #14",
-      "Ruffles — Right Wing — Attacking Substitute — #6"
+      "Ruff — Right Wing — On Loan to Belgium Men's National Team — #6"
     ].join("\n");
     try {
       await navigator.clipboard.writeText(roster);

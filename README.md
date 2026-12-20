@@ -37,9 +37,9 @@ Each section is a folder with its own index.html, so page URLs do not end in .ht
 | Brycen | RW | Right Wing Forward | 10 | Team captain · Substitute |
 | Kayden | CM | Central Midfielder | 5 | Substitute · Captain's armband |
 | Brady | CAM / CM / LB | Central Attacking Midfielder, Central Midfielder, Left Back | 14 | Substitute · Versatile |
-| Ruffles | RW | Right-wing attacking substitute | 6 | Substitute |
+| Ruff | RW | Right Wing | 6 | On loan to Belgium Men's National Team |
 
-Tessa is the senior goalkeeper and Mark is assigned as the right-wing forward. Brycen remains the team captain while listed as a substitute; Kayden currently holds the captain's armband and is also listed as a substitute. Brady and Ruffles remain substitutes. Player portraits are stored in assets/players/ as lowercase PNG files. Player descriptions are position-based and do not claim unconfirmed statistics or achievements.
+Tessa is the senior goalkeeper and Mark is assigned as the right-wing forward. Brycen remains the team captain while listed as a substitute; Kayden currently holds the captain's armband and is also listed as a substitute. Brady remains a substitute. Ruff (formerly displayed as Ruffles) is on loan to Belgium Men's National Team and is unavailable for USMNT selection during the loan. Player portraits are stored in assets/players/ as lowercase PNG files. Player descriptions are position-based and do not claim unconfirmed statistics or achievements.
 
 ## Player application form
 
@@ -71,7 +71,7 @@ Add confirmed Player of the Match winners to `window.USA_TEAM_RECORDS.awards`. A
 
 ## Formation builder
 
-The formation builder is part of `/lineup/`. Visitors can preview three outfield shapes and assign the three available outfield slots to Kayden, Brady, Brycen, Tessa, or Ruffles. Brady is listed as CAM / CM / LB; Mark remains fixed in goal. It is a local preview only; changing the formation does not change or save the official lineup.
+The formation builder is part of `/lineup/`. Visitors can preview three outfield shapes and assign the three available outfield slots to Kayden, Brady, Brycen, or Tessa. Ruff is omitted from the selector while on loan to Belgium. Brady is listed as CAM / CM / LB; Tessa is the senior goalkeeper, while Mark is assigned as the right-wing forward. It is a local preview only; changing the formation does not change or save the official lineup.
 
 ## Player cards and squad depth
 
