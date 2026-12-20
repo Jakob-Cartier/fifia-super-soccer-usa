@@ -140,6 +140,15 @@
         card.append(text("h3", fixture.opponent || "Opponent TBA"));
         card.append(text("p", [formatDate(fixture.date), fixture.time, fixture.competition].filter(Boolean).join(" · "), "match-list-meta"));
         if (fixture.venue) card.append(text("p", "Location: " + fixture.venue));
+        if (typeof fixture.url === "string" && /^https:\/\//i.test(fixture.url)) {
+          const venueLink = document.createElement("a");
+          venueLink.href = fixture.url;
+          venueLink.target = "_blank";
+          venueLink.rel = "noopener noreferrer";
+          venueLink.className = "feature-link";
+          venueLink.textContent = "OPEN USMNT HOME STADIUM →";
+          card.append(venueLink);
+        }
         fixtureList.append(card);
       });
     }

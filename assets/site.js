@@ -418,13 +418,13 @@
   }
   if (copyButton) copyButton.addEventListener("click", async () => {
     const roster = [
-      "USA NATIONAL TEAM — ROBLOX FIFA SUPER SOCCER",
-      "Mark — Senior Goalkeeper — #1",
-      "Kayden — CM — Central Midfielder — #5",
-      "Brady — CAM / CM / LB — #14",
-      "Brycen — RW — Captain — #10",
-      "Tessa — LW — Forward — #9",
-      "Ruffles — RW — Attacking Substitute — #6"
+      "UNITED STATES MEN'S NATIONAL TEAM — ROBLOX FIFA SUPER SOCCER",
+      "Tessa — Senior Goalkeeper — Starting Role — #9",
+      "Mark — Right Wing Forward — Starting Role — #1",
+      "Brycen — Right Wing Forward — Substitute — Team Captain — #10",
+      "Kayden — Central Midfielder — Substitute — Captain's Armband — #5",
+      "Brady — CAM / CM / Left Back — Substitute — #14",
+      "Ruffles — Right Wing — Attacking Substitute — #6"
     ].join("\n");
     try {
       await navigator.clipboard.writeText(roster);

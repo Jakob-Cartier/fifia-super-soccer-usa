@@ -32,14 +32,14 @@ Each section is a folder with its own index.html, so page URLs do not end in .ht
 
 | Player | Position | Role | Number | Team duty |
 |---|---|---|---:|---|
-| Mark | GK | Senior Goalkeeper | 1 | Starter |
-| Kayden | CM | Central Midfielder | 5 | Starter |
-| Brady | CAM / CM / LB | Central Attacking Midfielder, Central Midfielder, Left Back | 14 | Versatile squad option |
-| Brycen | RW | Forward | 10 | Captain |
-| Tessa | LW | Forward | 9 | Starter |
+| Tessa | GK | Senior Goalkeeper | 9 | Starting role |
+| Mark | RW | Right Wing Forward | 1 | Starting role |
+| Brycen | RW | Right Wing Forward | 10 | Team captain · Substitute |
+| Kayden | CM | Central Midfielder | 5 | Substitute · Captain's armband |
+| Brady | CAM / CM / LB | Central Attacking Midfielder, Central Midfielder, Left Back | 14 | Substitute · Versatile |
 | Ruffles | RW | Right-wing attacking substitute | 6 | Substitute |
 
-Mark is listed as the senior goalkeeper wearing squad number 1. Player portraits are stored in `assets/players/` as lowercase PNG files. Brady's portrait is `brady.png`; his collectible card intentionally crops the upper half of the avatar. Mark's portrait is `mark.png`. Player descriptions are position-based and do not claim unconfirmed statistics or achievements.
+Tessa is the senior goalkeeper and Mark is assigned as the right-wing forward. Brycen remains the team captain while listed as a substitute; Kayden currently holds the captain's armband and is also listed as a substitute. Brady and Ruffles remain substitutes. Player portraits are stored in assets/players/ as lowercase PNG files. Player descriptions are position-based and do not claim unconfirmed statistics or achievements.
 
 ## Player application form
 
@@ -61,7 +61,7 @@ The form uses the same Formspree endpoint as the player application form (`https
 
 ## Team calendar and events
 
-The interactive calendar is at `/calendar/`. It displays month navigation, selectable dates, selected-day details, and an upcoming-events list. Confirmed events are added to `assets/events.js` in the `window.USA_TEAM_EVENTS` array. Each event uses `id`, `date` (`YYYY-MM-DD`), `title`, and optional `time`, `type`, `description`, `location`, and secure `https://` `url` fields. Keep the array empty until events are confirmed; do not invent matches or practice times.
+The interactive calendar is at `/calendar/`. It displays month navigation, selectable dates, selected-day details, and an upcoming-events list. Confirmed events are added to `assets/events.js` in the `window.USA_TEAM_EVENTS` array. Each event uses `id`, `date` (`YYYY-MM-DD`), `title`, and optional `time`, `type`, `description`, `location`, and secure `https://` `url` fields. The current published schedule includes USMNT pre-match practice at 1:15 PM EST and a USMNT vs. Belgium Men's National Team friendly at 2:00 PM EST on Monday, December 21, 2026. Both are scheduled at the USMNT Home Stadium Roblox experience: https://www.roblox.com/games/98277253762342/.
 
 ## Team statistics and awards
 

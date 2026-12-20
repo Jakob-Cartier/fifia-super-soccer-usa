@@ -1,13 +1,5 @@
 /* Published by USA National Team Staff Workspace. */
 window.USA_TEAM_EVENTS = [
-  {
-    "id": "event-2026-11-17-team-practice-mwimkb1i",
-    "date": "2026-11-17",
-    "title": "Team Practice",
-    "time": "7:00 PM EST",
-    "type": "Practice",
-    "description": "Team Practice for those who show up, for those who don't, please fill out the in-activity form.",
-    "location": "United States National Team Practice Center",
-    "url": "https://www.roblox.com/games/118799541051028/Croatia-National-Team-Training-Center-V1"
-  }
+  {"id":"usmnt-practice-2026-12-21","date":"2026-12-21","title":"USMNT Pre-Match Practice","time":"1:15 PM EST","type":"Practice","description":"Pre-match team practice ahead of the international friendly against Belgium Men's National Team.","location":"USMNT Home Stadium","url":"https://www.roblox.com/games/98277253762342/"},
+  {"id":"usmnt-bmnt-friendly-2026-12-21","date":"2026-12-21","title":"USMNT vs. Belgium Men's National Team (BMNT)","time":"2:00 PM EST","type":"International Friendly","description":"United States Men's National Team home friendly against the Belgium Men's National Team.","location":"USMNT Home Stadium","url":"https://www.roblox.com/games/98277253762342/"}
 ];
